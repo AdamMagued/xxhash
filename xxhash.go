@@ -24,7 +24,7 @@ var primes = [...]uint64{prime1, prime2, prime3, prime4, prime5}
 
 // Digest implements hash.Hash64.
 //
-// The zero value of Digest is ready to use with a zero seed.
+// The zero value of Digest is ready to use, with seed 0 (see ResetWithSeed).
 type Digest struct {
 	v1    uint64
 	v2    uint64
